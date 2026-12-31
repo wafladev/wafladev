@@ -65,5 +65,4 @@ My first game: a first-person 3D platformer made in Godot 4. Climb giant platfor
 | Project | Description | Stack |
 |---|---|---|
 | [Music Live](https://github.com/wafladev/music-live) | Android 16/17 Live Update notification demo for music playback | Kotlin, Jetpack Compose |
-| [Pixel Eye](https://github.com/wafladev/pixel_eys) | Interactive pixel eye that follows the cursor, blinks on click, and reacts to rapid clicks | JavaScript, Canvas |
 | [T3KOTsite](https://github.com/wafladev/T3KOTsite) | Website for the T3KOT game | HTML, CSS |
