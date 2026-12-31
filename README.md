@@ -5,23 +5,22 @@
 <h1 align="center">wafla</h1>
 
 <p align="center">
-  Open-source developer and designer based in Warsaw. I build desktop and Android apps, experiment with interfaces, and develop small games.
+  Hi, I'm wafla. I'm an open-source developer and designer: I build apps, experiment with interfaces, and make small games.
 </p>
 
 <p align="center">
   <a href="https://github.com/wafladev?tab=repositories"><img src="https://img.shields.io/badge/GitHub-wafladev-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/Location-Warsaw-6f42c1?style=flat-square&logo=googlemaps&logoColor=white" alt="Warsaw">
-  <a href="https://github.com/wafladev/mzvpn"><img src="https://img.shields.io/badge/Current%20focus-VPN%20clients%20and%20UI-4c6ef5?style=flat-square" alt="Current focus"></a>
+  <a href="https://github.com/wafladev/mzvpn"><img src="https://img.shields.io/badge/Now%20building-mzvpn%20and%20FChumpy-4c6ef5?style=flat-square" alt="Now building mzvpn and FChumpy"></a>
 </p>
 
-## About
+## About me
 
-- Open-source developer and designer. I like clean interfaces, both classic and modern.
-- I build desktop and Android applications, experiment with UI, and develop small games.
-- Currently working on [mzvpn](https://github.com/wafladev/mzvpn) and [FChumpy](https://github.com/wafladev/FChumpy), two VPN clients built on Mozilla VPN (Firefox VPN) infrastructure with custom interfaces.
-- Learning game development with Godot and exploring new Android features such as Live Updates.
+- I'm a developer and designer. Design is what I enjoy most: classic interfaces, modern Android UI, small pixel details.
+- I like making complete things: desktop apps in Rust, Android apps in Kotlin, and small games in Godot.
+- Right now I'm working on [mzvpn](https://github.com/wafladev/mzvpn) and [FChumpy](https://github.com/wafladev/FChumpy), two VPN clients with the same Mozilla VPN (Firefox VPN) backend but very different interfaces.
+- I'm still learning game development with Godot and exploring new Android features such as Live Updates.
 
-## Tech stack
+## Tools I use
 
 <p>
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
@@ -40,29 +39,29 @@
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 </p>
 
-## Projects
+## My projects
 
 ### mzvpn — windows 95 vpn
 
-Desktop VPN client for Windows and Linux with a classic Windows 95 interface. Written in Rust with egui and the sing-box tunnel core; connects to Mozilla VPN (Firefox VPN) servers over HTTP/2 or HTTP/3 through a Firefox Account.
+A desktop VPN client I built for Windows and Linux with a classic Windows 95 interface. It is written in Rust with egui and the sing-box tunnel core; it connects to Mozilla VPN (Firefox VPN) servers over HTTP/2 or HTTP/3 through a Firefox Account.
 
 [Repository](https://github.com/wafladev/mzvpn) | [Releases](https://github.com/wafladev/mzvpn/releases)
 
 ### FChumpy
 
-Material 3 Expressive VPN client for Android phones, tablets, and Android TV. Built on the Chumpy interface with a sing-box core, Mozilla account sign-in, and controller support.
+An Android VPN client I built on top of the Chumpy interface: Material 3 Expressive design for phones, tablets, and Android TV, a sing-box core, Mozilla account sign-in, and controller support.
 
 [Repository](https://github.com/wafladev/FChumpy)
 
 ### T3KOT
 
-My first game: a first-person 3D platformer made in Godot 4. Climb giant platforms through the fog, wall-jump in slow motion, and reach the top.
+My first game: a first-person 3D platformer made in Godot 4. You climb giant platforms through the fog, wall-jump in slow motion, and try to reach the top.
 
 [Repository](https://github.com/wafladev/T3KOT) | [Website](https://github.com/wafladev/T3KOTsite)
 
-### More projects
+### More things I made
 
-| Project | Description | Stack |
+| Project | What it is | Made with |
 |---|---|---|
-| [Music Live](https://github.com/wafladev/music-live) | Android 16/17 Live Update notification demo for music playback | Kotlin, Jetpack Compose |
-| [T3KOTsite](https://github.com/wafladev/T3KOTsite) | Website for the T3KOT game | HTML, CSS |
+| [Music Live](https://github.com/wafladev/music-live) | A small Android demo for Android 16/17 Live Updates showing music playback controls | Kotlin, Jetpack Compose |
+| [T3KOTsite](https://github.com/wafladev/T3KOTsite) | The website I made for T3KOT | HTML, CSS |
